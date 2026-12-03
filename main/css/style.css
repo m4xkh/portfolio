@@ -60,13 +60,17 @@ header {
     padding: 4rem, 2rem;
     margin: 2rem;
     margin-bottom: 7rem;
-
 }
 
 header h1 {
+    font-size: 4.5rem;
     text-shadow: -5px 5px 0px #d1629acc, -10px 10px 0px #d1629a99, -15px 15px 0px #d1629a44;
 }
 
+.cleartrail {
+    font-size: 1rem;
+    color: var(--accent-3);
+}
 nav a,
 footer a {
     text-decoration: none;
@@ -86,6 +90,7 @@ footer a:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
+
 }
 
 .hamburger {
@@ -177,6 +182,9 @@ main {
     margin: 2rem 0;
 }
 
+.accent-color-3 {
+    color: var(--accent-3);
+}
 
 /* subpage styling */
 #bio {
