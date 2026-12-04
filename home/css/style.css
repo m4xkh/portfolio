@@ -254,6 +254,16 @@ footer img {
     margin: 0.5rem;
 }
 
+.returnbutton {
+    text-align: center;
+
+}
+
+.returnbutton a {
+    color:var(--accent-3);
+    font-size: 1.5rem;
+}
+
 @media (max-width: 750px) {
     footer p {
         font-size: 1.2rem;
